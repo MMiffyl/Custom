@@ -1,0 +1,32 @@
+.vs
+.vsconfig
+.svn
+.idea
+.vscode
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+*.sentry-native
+
+
+# 虚幻常规目录忽略
+**/Binaries
+**/Intermediate
+Build/*
+!Build/Windows
+Content/*
+DerivedDataCache/*
+Saved/*
+Plugins
+
+# 原始 proto 文件不入库
+Misc/raw-proto
+Tools/export-proto-to-kts
+update.bat
+EspionageV3.code-workspace
+.ignore
