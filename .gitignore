@@ -19,10 +19,8 @@
 **/Intermediate
 Build/*
 !Build/Windows
-Content/*
 DerivedDataCache/*
 Saved/*
-Plugins
 
 # 原始 proto 文件不入库
 Misc/raw-proto
